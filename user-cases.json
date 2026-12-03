@@ -1,0 +1,93 @@
+{
+  "$schema": "https://hubera.cloud/schemas/user-cases.v1.json",
+  "app": "JobbingTrack",
+  "repo": "JobbingTrack",
+  "_note": "Parcours de référence par rôle. Lu par Hubera Admin (Mermaid) et les tests E2E.",
+  "roles": {
+    "admin": {
+      "label": "Compte Admin",
+      "email_env": "SEED_EMAIL"
+    },
+    "standard": {
+      "label": "Compte Utilisateur standard (test)",
+      "email_env": "SEED_EMAIL_QA"
+    }
+  },
+  "userCases": [
+    {
+      "id": "JOBBINGTRACK-AUTH-01",
+      "title": "Connexion et session",
+      "role": "standard",
+      "flow": [
+        "standard",
+        "auth_login",
+        "session_ok",
+        "accueil"
+      ],
+      "expected": "Session Hubera ID valide, accueil visible sans erreur."
+    },
+    {
+      "id": "JOBBINGTRACK-NOM-01",
+      "title": "Parcours nominal",
+      "role": "standard",
+      "flow": [
+        "standard",
+        "accueil",
+        "action_principale",
+        "resultat_conforme"
+      ],
+      "expected": "Le parcours principal fonctionne sans erreur bloquante."
+    },
+    {
+      "id": "JOBBINGTRACK-PERM-01",
+      "title": "Contrainte de permissions",
+      "role": "standard",
+      "flow": [
+        "standard",
+        "tentative_admin",
+        "refus_403"
+      ],
+      "expected": "Le compte standard n'accède pas au back-office."
+    },
+    {
+      "id": "JOBBINGTRACK-ADMIN-01",
+      "title": "Accès back-office et gestion",
+      "role": "admin",
+      "flow": [
+        "admin",
+        "admin_login",
+        "backoffice",
+        "gestion_ok"
+      ],
+      "expected": "Back-office accessible, gestion des utilisateurs opérationnelle."
+    },
+    {
+      "id": "JOBBINGTRACK-ADMIN-02",
+      "title": "Validation des flux globaux",
+      "role": "admin",
+      "flow": [
+        "admin",
+        "admin_login",
+        "supervision",
+        "flux_valides"
+      ],
+      "expected": "Santé, logs et flux globaux validés du côté admin."
+    }
+  ],
+  "bugSources": [
+    {
+      "kind": "email",
+      "provider": "himalaya",
+      "mailbox": "INBOX"
+    },
+    {
+      "kind": "docs",
+      "project": "jobbingtrack",
+      "category": "bug"
+    }
+  ],
+  "diagram": {
+    "type": "mermaid",
+    "entry": "flowchart TD"
+  }
+}

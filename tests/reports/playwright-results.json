@@ -2,7 +2,7 @@
   "config": {
     "configFile": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/playwright.config.ts",
     "rootDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
-    "forbidOnly": false,
+    "forbidOnly": true,
     "fullyParallel": true,
     "globalSetup": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/global-setup.ts",
     "globalTeardown": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/global-teardown.ts",
@@ -10,9 +10,7 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {
-      "actualWorkers": 3
-    },
+    "metadata": {},
     "preserveOutput": "always",
     "reporter": [
       [
@@ -43,10 +41,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "chromium",
         "name": "chromium",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -59,10 +55,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "firefox",
         "name": "firefox",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -75,10 +69,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "webkit",
         "name": "webkit",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -91,10 +83,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Mobile Chrome",
         "name": "Mobile Chrome",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -107,10 +97,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Mobile Safari",
         "name": "Mobile Safari",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -123,10 +111,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Mobile Chrome Landscape",
         "name": "Mobile Chrome Landscape",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -139,10 +125,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Mobile Safari Landscape",
         "name": "Mobile Safari Landscape",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -155,10 +139,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Tablet Chrome",
         "name": "Tablet Chrome",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -171,10 +153,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Tablet Safari",
         "name": "Tablet Safari",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e",
@@ -187,10 +167,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "API",
         "name": "API",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/api",
@@ -203,10 +181,8 @@
       {
         "outputDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/test-results",
         "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 3
-        },
+        "retries": 2,
+        "metadata": {},
         "id": "Backend",
         "name": "Backend",
         "testDir": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/backend",
@@ -221,220 +197,48 @@
     "updateSnapshots": "missing",
     "updateSourceMethod": "patch",
     "version": "1.56.1",
-    "workers": 8,
+    "workers": 1,
     "webServer": null
   },
-  "suites": [
+  "suites": [],
+  "errors": [
     {
-      "title": "specs/email-workflows.spec.ts",
-      "file": "specs/email-workflows.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "Workflows Email Complets",
-          "file": "specs/email-workflows.spec.ts",
-          "line": 89,
-          "column": 6,
-          "specs": [],
-          "suites": [
-            {
-              "title": "Inscription avec vérification email",
-              "file": "specs/email-workflows.spec.ts",
-              "line": 95,
-              "column": 17,
-              "specs": [
-                {
-                  "title": "inscription → email de vérification → vérif → login (mailhog)",
-                  "ok": false,
-                  "tags": [],
-                  "tests": [
-                    {
-                      "timeout": 30000,
-                      "annotations": [],
-                      "expectedStatus": "passed",
-                      "projectId": "chromium",
-                      "projectName": "chromium",
-                      "results": [
-                        {
-                          "workerIndex": 0,
-                          "parallelIndex": 0,
-                          "status": "failed",
-                          "duration": 15902,
-                          "error": {
-                            "message": "Error: MailHog devrait capturer l’email de vérification en mode mailhog\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
-                            "stack": "Error: MailHog devrait capturer l’email de vérification en mode mailhog\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n    at /home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/email-workflows.spec.ts:147:95",
-                            "location": {
-                              "file": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/email-workflows.spec.ts",
-                              "column": 95,
-                              "line": 147
-                            },
-                            "snippet": "\u001b[0m \u001b[90m 145 |\u001b[39m         \u001b[36mif\u001b[39m (mailhogAvailable \u001b[33m&&\u001b[39m target \u001b[33m===\u001b[39m \u001b[32m'__MAILHOG__'\u001b[39m) {\n \u001b[90m 146 |\u001b[39m           \u001b[36mconst\u001b[39m msg \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m waitForLatestMessage(mailhogCountBefore\u001b[33m,\u001b[39m { timeoutMs\u001b[33m:\u001b[39m \u001b[35m15000\u001b[39m\u001b[33m,\u001b[39m pollMs\u001b[33m:\u001b[39m \u001b[35m800\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 147 |\u001b[39m           expect(msg\u001b[33m,\u001b[39m \u001b[32m'MailHog devrait capturer l’email de vérification en mode mailhog'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 148 |\u001b[39m         }\n \u001b[90m 149 |\u001b[39m\n \u001b[90m 150 |\u001b[39m         \u001b[90m// Vérification \"source de vérité\" : EmailLog (marche en mailhog et en SMTP réel)\u001b[39m\u001b[0m"
-                          },
-                          "errors": [
-                            {
-                              "location": {
-                                "file": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/email-workflows.spec.ts",
-                                "column": 95,
-                                "line": 147
-                              },
-                              "message": "Error: MailHog devrait capturer l’email de vérification en mode mailhog\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m\n\n\u001b[0m \u001b[90m 145 |\u001b[39m         \u001b[36mif\u001b[39m (mailhogAvailable \u001b[33m&&\u001b[39m target \u001b[33m===\u001b[39m \u001b[32m'__MAILHOG__'\u001b[39m) {\n \u001b[90m 146 |\u001b[39m           \u001b[36mconst\u001b[39m msg \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m waitForLatestMessage(mailhogCountBefore\u001b[33m,\u001b[39m { timeoutMs\u001b[33m:\u001b[39m \u001b[35m15000\u001b[39m\u001b[33m,\u001b[39m pollMs\u001b[33m:\u001b[39m \u001b[35m800\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 147 |\u001b[39m           expect(msg\u001b[33m,\u001b[39m \u001b[32m'MailHog devrait capturer l’email de vérification en mode mailhog'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 148 |\u001b[39m         }\n \u001b[90m 149 |\u001b[39m\n \u001b[90m 150 |\u001b[39m         \u001b[90m// Vérification \"source de vérité\" : EmailLog (marche en mailhog et en SMTP réel)\u001b[39m\u001b[0m\n\u001b[2m    at /home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/email-workflows.spec.ts:147:95\u001b[22m"
-                            }
-                          ],
-                          "stdout": [],
-                          "stderr": [],
-                          "retry": 0,
-                          "startTime": "2026-03-04T07:16:20.232Z",
-                          "annotations": [],
-                          "attachments": [],
-                          "errorLocation": {
-                            "file": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/email-workflows.spec.ts",
-                            "column": 95,
-                            "line": 147
-                          }
-                        }
-                      ],
-                      "status": "unexpected"
-                    }
-                  ],
-                  "id": "6daceeada868f1a0792f-c6381a2d34eb1f741007",
-                  "file": "specs/email-workflows.spec.ts",
-                  "line": 107,
-                  "column": 11
-                },
-                {
-                  "title": "sans vérification email, le login est refusé (401)",
-                  "ok": true,
-                  "tags": [],
-                  "tests": [
-                    {
-                      "timeout": 30000,
-                      "annotations": [],
-                      "expectedStatus": "passed",
-                      "projectId": "chromium",
-                      "projectName": "chromium",
-                      "results": [
-                        {
-                          "workerIndex": -1,
-                          "parallelIndex": -1,
-                          "status": "skipped",
-                          "duration": 0,
-                          "errors": [],
-                          "stdout": [],
-                          "stderr": [],
-                          "retry": 0,
-                          "startTime": "2026-03-04T07:16:36.199Z",
-                          "annotations": [],
-                          "attachments": []
-                        }
-                      ],
-                      "status": "skipped"
-                    }
-                  ],
-                  "id": "6daceeada868f1a0792f-575b774189eb706427d2",
-                  "file": "specs/email-workflows.spec.ts",
-                  "line": 174,
-                  "column": 9
-                }
-              ]
-            },
-            {
-              "title": "Reset password complet via MailHog",
-              "file": "specs/email-workflows.spec.ts",
-              "line": 196,
-              "column": 8,
-              "specs": [
-                {
-                  "title": "forgot-password envoie un email avec lien de reset",
-                  "ok": true,
-                  "tags": [],
-                  "tests": [
-                    {
-                      "timeout": 30000,
-                      "annotations": [],
-                      "expectedStatus": "passed",
-                      "projectId": "chromium",
-                      "projectName": "chromium",
-                      "results": [
-                        {
-                          "workerIndex": 1,
-                          "parallelIndex": 1,
-                          "status": "passed",
-                          "duration": 226,
-                          "errors": [],
-                          "stdout": [],
-                          "stderr": [],
-                          "retry": 0,
-                          "startTime": "2026-03-04T07:16:20.209Z",
-                          "annotations": [],
-                          "attachments": []
-                        }
-                      ],
-                      "status": "expected"
-                    }
-                  ],
-                  "id": "6daceeada868f1a0792f-7abae1a1f8b2f58b0efb",
-                  "file": "specs/email-workflows.spec.ts",
-                  "line": 216,
-                  "column": 9
-                }
-              ]
-            },
-            {
-              "title": "Reset password via UI",
-              "file": "specs/email-workflows.spec.ts",
-              "line": 259,
-              "column": 8,
-              "specs": [
-                {
-                  "title": "page forgot-password est accessible et fonctionnelle",
-                  "ok": true,
-                  "tags": [],
-                  "tests": [
-                    {
-                      "timeout": 30000,
-                      "annotations": [],
-                      "expectedStatus": "passed",
-                      "projectId": "chromium",
-                      "projectName": "chromium",
-                      "results": [
-                        {
-                          "workerIndex": 2,
-                          "parallelIndex": 2,
-                          "status": "passed",
-                          "duration": 1132,
-                          "errors": [],
-                          "stdout": [],
-                          "stderr": [],
-                          "retry": 0,
-                          "startTime": "2026-03-04T07:16:20.248Z",
-                          "annotations": [],
-                          "attachments": []
-                        }
-                      ],
-                      "status": "expected"
-                    }
-                  ],
-                  "id": "6daceeada868f1a0792f-af3e284e8f03b25e1949",
-                  "file": "specs/email-workflows.spec.ts",
-                  "line": 260,
-                  "column": 9
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "message": "Error: TEST_REAL_EMAIL doit etre defini pour lancer ce test email reel.",
+      "stack": "Error: TEST_REAL_EMAIL doit etre defini pour lancer ce test email reel.\n    at requireEnv (/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-bluemail.spec.ts:15:21)\n    at Object.<anonymous> (/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-bluemail.spec.ts:19:103)",
+      "location": {
+        "file": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-bluemail.spec.ts",
+        "column": 21,
+        "line": 15
+      },
+      "snippet": "   at specs/mobile/mobile-email-verification-bluemail.spec.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m \u001b[36mfunction\u001b[39m requireEnv(name\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m string {\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m value \u001b[33m=\u001b[39m process\u001b[33m.\u001b[39menv[name]\u001b[33m?\u001b[39m\u001b[33m.\u001b[39mtrim()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mvalue) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`${name} doit etre defini pour lancer ce test email reel.`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   \u001b[36mreturn\u001b[39m value\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+    },
+    {
+      "message": "Error: TEST_REAL_EMAIL doit etre defini pour lancer ce test email reel.",
+      "stack": "Error: TEST_REAL_EMAIL doit etre defini pour lancer ce test email reel.\n    at requireEnv (/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-gmail.spec.ts:15:21)\n    at Object.<anonymous> (/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-gmail.spec.ts:19:76)",
+      "location": {
+        "file": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-gmail.spec.ts",
+        "column": 21,
+        "line": 15
+      },
+      "snippet": "   at specs/mobile/mobile-email-verification-gmail.spec.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m \u001b[36mfunction\u001b[39m requireEnv(name\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m string {\n \u001b[90m 14 |\u001b[39m   \u001b[36mconst\u001b[39m value \u001b[33m=\u001b[39m process\u001b[33m.\u001b[39menv[name]\u001b[33m?\u001b[39m\u001b[33m.\u001b[39mtrim()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m   \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mvalue) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`${name} doit etre defini pour lancer ce test email reel.`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m   \u001b[36mreturn\u001b[39m value\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+    },
+    {
+      "message": "Error: TEST_REAL_EMAIL doit etre defini pour lancer ce test email reel.",
+      "stack": "Error: TEST_REAL_EMAIL doit etre defini pour lancer ce test email reel.\n    at requireEnv (/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-proton.spec.ts:14:21)\n    at Object.<anonymous> (/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-proton.spec.ts:18:101)",
+      "location": {
+        "file": "/home/pactivisme/Documents/Dev/Perso/JobbingTrack/tests/e2e/specs/mobile/mobile-email-verification-proton.spec.ts",
+        "column": 21,
+        "line": 14
+      },
+      "snippet": "   at specs/mobile/mobile-email-verification-proton.spec.ts:14\n\n\u001b[0m \u001b[90m 12 |\u001b[39m \u001b[36mfunction\u001b[39m requireEnv(name\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m string {\n \u001b[90m 13 |\u001b[39m   \u001b[36mconst\u001b[39m value \u001b[33m=\u001b[39m process\u001b[33m.\u001b[39menv[name]\u001b[33m?\u001b[39m\u001b[33m.\u001b[39mtrim()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m   \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mvalue) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`${name} doit etre defini pour lancer ce test email reel.`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m   \u001b[36mreturn\u001b[39m value\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m }\n \u001b[90m 17 |\u001b[39m\u001b[0m"
     }
   ],
-  "errors": [],
   "stats": {
-    "startTime": "2026-03-04T07:16:19.517Z",
-    "duration": 16693.16,
-    "expected": 2,
-    "skipped": 1,
-    "unexpected": 1,
+    "startTime": "2026-12-03T11:13:47.922Z",
+    "duration": 453.096,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
     "flaky": 0
   }
 }
