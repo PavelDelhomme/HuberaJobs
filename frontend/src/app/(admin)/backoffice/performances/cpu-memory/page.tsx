@@ -66,7 +66,7 @@ const VIEWS = [
 
 type CpuMemoryView = (typeof VIEWS)[number]["id"];
 
-interface ContainerInfo extends LiveContainerRow {}
+type ContainerInfo = LiveContainerRow;
 
 interface ContainerMetric {
   timestamp: string;
